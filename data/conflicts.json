@@ -1,42 +1,18 @@
 {
-  "generated": "2026-11-30T02:48:43.955Z",
-  "count": 25,
+  "generated": "2026-12-01T10:02:58.319Z",
+  "count": 23,
   "conflicts": [
     {
       "key": "6-349-8888-165-SS1#",
       "kept": {
         "farmer": "Assembly",
-        "ext": 3064.1766056
-      },
-      "dropped": {
-        "farmer": "Assembly",
         "ext": 6903.5876272
-      },
-      "oid": 60025
-    },
-    {
-      "key": "7-405-1727-5-K10#Lingayapalem",
-      "kept": {
-        "farmer": "VEMPARALA ANJAMMA",
-        "ext": 720
-      },
-      "dropped": {
-        "farmer": "VEMPARALA ANJAMMA",
-        "ext": 720
-      },
-      "oid": 64303
-    },
-    {
-      "key": "6-349-8888-165-SS1#",
-      "kept": {
-        "farmer": "Assembly",
-        "ext": 3064.1766056
       },
       "dropped": {
         "farmer": "Assembly",
         "ext": 180094.9306244
       },
-      "oid": 66151
+      "oid": 94393
     },
     {
       "key": "3-544-1919-0-A126#",
@@ -48,7 +24,7 @@
         "farmer": "National Fisheries Development Board Acquarium",
         "ext": 8088.956238
       },
-      "oid": 66164
+      "oid": 68383
     },
     {
       "key": "22-716-4493-90-U2#Nowlur",
@@ -60,7 +36,7 @@
         "farmer": "APCRDA",
         "ext": 288.0020704
       },
-      "oid": 69523
+      "oid": 71511
     },
     {
       "key": "28-821-4790-31-RV#Nowlur",
@@ -72,7 +48,7 @@
         "farmer": "APCRDA",
         "ext": 179.9951956
       },
-      "oid": 69534
+      "oid": 71525
     },
     {
       "key": "8-414-2835-0-A128#",
@@ -84,7 +60,7 @@
         "farmer": "Isha Foundation adjacent Park",
         "ext": 18148.0371864
       },
-      "oid": 69928
+      "oid": 71934
     },
     {
       "key": "3-544-1919-0-A126#",
@@ -96,7 +72,7 @@
         "farmer": "National Fisheries Development Board(NFDB)​",
         "ext": 9795.1584588
       },
-      "oid": 69929
+      "oid": 71935
     },
     {
       "key": "6-344-2144-29-RV#Lingayapalem",
@@ -108,7 +84,7 @@
         "farmer": "APCRDA",
         "ext": 39.0357132
       },
-      "oid": 69938
+      "oid": 95326
     },
     {
       "key": "6-344-2144-29-RV#Lingayapalem",
@@ -120,7 +96,7 @@
         "farmer": "APCRDA",
         "ext": 1682.8766152
       },
-      "oid": 69940
+      "oid": 95328
     },
     {
       "key": "6-344-2145-19-RV#Lingayapalem",
@@ -132,31 +108,31 @@
         "farmer": "APCRDA",
         "ext": 2077.5579968
       },
-      "oid": 69941
+      "oid": 95329
     },
     {
       "key": "6-349-8888-165-SS1#",
       "kept": {
         "farmer": "Assembly",
-        "ext": 3064.1766056
+        "ext": 6903.5876272
       },
       "dropped": {
         "farmer": "Assembly",
         "ext": 50060.5671192
       },
-      "oid": 70889
+      "oid": 95553
     },
     {
       "key": "6-349-8888-165-SS1#",
       "kept": {
         "farmer": "Assembly",
-        "ext": 3064.1766056
+        "ext": 6903.5876272
       },
       "dropped": {
         "farmer": "Assembly",
         "ext": 32719.5625196
       },
-      "oid": 70890
+      "oid": 95554
     },
     {
       "key": "14-567-1191-0-A129#",
@@ -168,67 +144,67 @@
         "farmer": "Art of Living Park",
         "ext": 17947.3476028
       },
-      "oid": 79693
+      "oid": 5277
     },
     {
       "key": "6-349-8888-165-SS1#",
       "kept": {
         "farmer": "Assembly",
-        "ext": 3064.1766056
+        "ext": 6903.5876272
       },
       "dropped": {
         "farmer": "Assembly",
         "ext": 32813.4233328
       },
-      "oid": 79807
+      "oid": 76704
     },
     {
       "key": "6-349-8888-165-SS1#",
       "kept": {
         "farmer": "Assembly",
-        "ext": 3064.1766056
+        "ext": 6903.5876272
       },
       "dropped": {
         "farmer": "Assembly",
         "ext": 82388.752622
       },
-      "oid": 79808
+      "oid": 76705
     },
     {
       "key": "6-349-8888-165-SS1#",
       "kept": {
         "farmer": "Assembly",
-        "ext": 3064.1766056
+        "ext": 6903.5876272
       },
       "dropped": {
         "farmer": "Assembly",
         "ext": 6797.6970424
       },
-      "oid": 79809
+      "oid": 76706
     },
     {
       "key": "6-349-8888-165-SS1#",
       "kept": {
         "farmer": "Assembly",
-        "ext": 3064.1766056
+        "ext": 6903.5876272
       },
       "dropped": {
         "farmer": "Assembly",
         "ext": 52737.905176
       },
-      "oid": 79810
+      "oid": 76707
     },
     {
       "key": "6-349-8888-165-SS1#",
       "kept": {
         "farmer": "Assembly",
-        "ext": 3064.1766056
+        "ext": 6903.5876272
       },
       "dropped": {
         "farmer": "Assembly",
         "ext": 32719.5568568
       },
-      "oid": 79811
+      "oid": 76708
     },
     {
       "key": "7-405-1727-15-CV#Lingayapalem",
@@ -240,7 +216,7 @@
         "farmer": "APCRDA",
         "ext": 224.881888
       },
-      "oid": 80159
+      "oid": 76810
     },
     {
       "key": "6-344-2148-4-RV#Lingayapalem",
@@ -252,7 +228,7 @@
         "farmer": "APCRDA",
         "ext": 2343.1150512
       },
-      "oid": 7293
+      "oid": 79218
     },
     {
       "key": "6-344-2148-4-RV#Lingayapalem",
@@ -264,7 +240,7 @@
         "farmer": "APCRDA",
         "ext": 3637.6489424
       },
-      "oid": 7294
+      "oid": 79219
     },
     {
       "key": "7-392-2061-42-RAA#Uddandarayunipalem",
@@ -276,31 +252,31 @@
         "farmer": "APCRDA",
         "ext": 1770.10069859
       },
-      "oid": 7304
+      "oid": 79229
     },
     {
-      "key": "1-257-1601-15-C14#Abbarajupalem",
+      "key": "6-349-8888-165-SS1#",
       "kept": {
-        "farmer": "",
-        "ext": 870.00031917
+        "farmer": "Assembly",
+        "ext": 6903.5876272
       },
       "dropped": {
-        "farmer": "",
-        "ext": 870.00031917
+        "farmer": "Assembly",
+        "ext": 3064.1766056
       },
-      "oid": 7906
+      "oid": 80502
     },
     {
-      "key": "1-257-1601-16-C14#Abbarajupalem",
+      "key": "7-405-1727-5-K10#Lingayapalem",
       "kept": {
-        "farmer": "Shaik Khasim Saheb",
-        "ext": 870.00031924
+        "farmer": "VEMPARALA ANJAMMA",
+        "ext": 720
       },
       "dropped": {
-        "farmer": "",
-        "ext": 870.00031924
+        "farmer": "VEMPARALA ANJAMMA",
+        "ext": 720
       },
-      "oid": 7907
+      "oid": 81787
     }
   ]
 }
